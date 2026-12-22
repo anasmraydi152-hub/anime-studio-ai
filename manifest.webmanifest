@@ -1,0 +1,11 @@
+{
+  "name": "ANIME STUDIO AI",
+  "short_name": "Anime Studio",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0b0b14",
+  "theme_color": "#10101b",
+  "lang": "ar",
+  "dir": "rtl"
+}
